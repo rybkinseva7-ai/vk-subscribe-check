@@ -2,8 +2,7 @@ from flask import Flask, request
 import sqlite3
 
 app = Flask(__name__)
-
-CONFIRMATION_CODE = "ts"
+CONFIRMATION_CODE = "8ccbd290"
 SECRET = "4d65ae60"
 
 def db():
